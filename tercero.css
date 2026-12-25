@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    color: #573443;
+    padding: 45px 80px;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heart {
+    color: #d63384;
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 43px);
+    color: #a52d65;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #91677a;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* FOTOGRAFÍA */
+
+.photo-container {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto 30px;
+    padding: 10px;
+    background: white;
+    border-radius: 17px;
+    box-shadow: 0 8px 25px rgba(117, 49, 78, .15);
+}
+
+.photo-container img {
+    display: block;
+    width: 100%;
+    max-height: 330px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* TARJETA DEL MENSAJE */
+
+.message-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 30px 35px;
+    background: rgba(255, 255, 255, .78);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(117, 49, 78, .10);
+    text-align: left;
+}
+
+.message-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #b33b72;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.message-card p {
+    color: #795063;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.message-card .final-message {
+    color: #c04f82;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
+
+/* FIRMA */
+
+.signature {
+    margin-top: 25px;
+    color: #ad6483;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+/* FLECHA IZQUIERDA */
+
+.back-arrow {
+    position: fixed;
+    top: 50%;
+    left: 25px;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #d63384;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+    transition: .3s;
+    z-index: 100;
+}
+
+.back-arrow:hover {
+    background: #d63384;
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* FLECHA DERECHA */
+
+.next-arrow {
+    position: fixed;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #d63384;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+    transition: .3s;
+    z-index: 100;
+}
+
+.next-arrow:hover {
+    background: #d63384;
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 75px 18px 90px;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    .photo-container {
+        max-width: 350px;
+    }
+
+    .photo-container img {
+        max-height: 280px;
+    }
+
+    .message-card {
+        padding: 24px 20px;
+    }
+
+    .message-card h2 {
+        font-size: 20px;
+    }
+
+    .back-arrow {
+        top: 18px;
+        left: 15px;
+        transform: none;
+    }
+
+    .back-arrow:hover {
+        transform: scale(1.1);
+    }
+
+    .next-arrow {
+        top: 18px;
+        right: 15px;
+        transform: none;
+    }
+
+    .next-arrow:hover {
+        transform: scale(1.1);
+    }
+}

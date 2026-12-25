@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #fce4ec,
+        #f8bbd0,
+        #fce4ec
+    );
+
+    font-family: 'Poppins', sans-serif;
+    color: #854c61;
+}
+
+.container {
+    width: 90%;
+    max-width: 480px;
+    padding: 45px 35px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 25px;
+
+    box-shadow: 0 15px 50px rgba(160, 80, 110, 0.15);
+
+    animation: appear 1.2s ease;
+    z-index: 2;
+}
+
+.heart-icon {
+    font-size: 65px;
+    color: #d66d91;
+    animation: heartbeat 1.5s infinite;
+}
+
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    color: #b87590;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 15px 0;
+    color: #a65373;
+}
+
+.divider {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    color: #d889a5;
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #926477;
+}
+
+.date-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #edbfd0;
+    border-radius: 12px;
+    background: #fff9fb;
+
+    color: #854c61;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #cf7797;
+    box-shadow: 0 0 12px rgba(207,119,151,0.2);
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #e99ab5,
+        #ce7195
+    );
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(190, 90, 130, 0.25);
+}
+
+#message {
+    min-height: 22px;
+    font-size: 13px;
+    color: #b34d76;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #bc8298;
+}
+
+/* Corazones flotantes */
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    color: rgba(255,255,255,0.8);
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}

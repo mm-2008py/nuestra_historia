@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #20182c, #493047, #241b30);
+    color: #fff;
+    font-family: Georgia, serif;
+    padding: 65px 25px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #eac6cf;
+    letter-spacing: 4px;
+    font: 11px Arial, sans-serif;
+    margin-bottom: 18px;
+}
+
+h1 {
+    color: #ffe5e8;
+    font-size: clamp(38px, 7vw, 58px);
+    margin-bottom: 18px;
+}
+
+.intro {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    color: #eadde7;
+}
+
+.letters {
+    display: grid;
+    gap: 18px;
+    text-align: left;
+}
+
+.letter {
+    background: #fff4ed;
+    color: #513847;
+    border-radius: 15px;
+    padding: 23px 25px;
+    box-shadow: 0 8px 25px #0002;
+    transition: .3s;
+}
+
+.letter summary {
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: bold;
+    color: #9a526d;
+    list-style: none;
+}
+
+.letter summary::after {
+    content: "+";
+    float: right;
+    font: 24px Arial;
+}
+
+.letter[open] summary::after {
+    content: "−";
+}
+
+.letter p {
+    padding-top: 20px;
+    line-height: 1.9;
+    color: #654d5b;
+}
+
+.bottom-text {
+    margin-top: 35px;
+    color: #eac6cf;
+    font-style: italic;
+}
+
+.arrow {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffe5e8;
+    color: #59364a;
+    text-decoration: none;
+    font: 30px Arial;
+    transition: .3s;
+    z-index: 10;
+}
+
+.arrow:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.12);
+}
+
+.left { left: 22px; }
+.right { right: 22px; }
+
+@media(max-width: 650px) {
+    body { padding: 45px 18px 85px; }
+    .arrow {
+        top: auto;
+        bottom: 18px;
+        transform: none;
+    }
+    .arrow:hover { transform: scale(1.1); }
+    .left { left: 18px; }
+    .right { right: 18px; }
+}

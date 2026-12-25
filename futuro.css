@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(140deg, #172b32, #29434a, #182b35);
+    color: white;
+    font-family: Georgia, serif;
+    padding: 65px 25px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #b8d9ce;
+    letter-spacing: 4px;
+    font: 11px Arial, sans-serif;
+    margin-bottom: 18px;
+}
+
+h1 {
+    color: #e4f4e9;
+    font-size: clamp(38px, 7vw, 60px);
+    margin-bottom: 20px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    color: #d6e5e0;
+}
+
+.dreams {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dream {
+    padding: 28px 22px;
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.dream:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,.14);
+}
+
+.dream span {
+    font-size: 35px;
+}
+
+.dream h2 {
+    color: #cce8dc;
+    font-size: 21px;
+    margin: 15px 0 10px;
+}
+
+.dream p {
+    line-height: 1.7;
+    color: #d7e4e0;
+}
+
+.closing {
+    margin: 35px auto 0;
+    max-width: 700px;
+    padding: 28px;
+    border-top: 1px solid #b8d9ce66;
+    line-height: 1.9;
+    color: #e1eee8;
+}
+
+.closing span {
+    display: block;
+    margin-top: 15px;
+    color: #b8d9ce;
+    font-style: italic;
+}
+
+.arrow {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #d9eee4;
+    color: #203b36;
+    text-decoration: none;
+    font: 30px Arial;
+    transition: .3s;
+    z-index: 10;
+}
+
+.arrow:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.12);
+}
+
+.left { left: 22px; }
+.right { right: 22px; }
+
+@media(max-width: 650px) {
+    body { padding: 45px 18px 85px; }
+    .dreams { grid-template-columns: 1fr; }
+    .arrow {
+        top: auto;
+        bottom: 18px;
+        transform: none;
+    }
+    .arrow:hover { transform: scale(1.1); }
+    .left { left: 18px; }
+    .right { right: 18px; }
+}

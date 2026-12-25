@@ -1,0 +1,356 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    color: #573443;
+    min-height: 100vh;
+}
+
+/* FLECHA PARA VOLVER */
+
+.back-arrow {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #d63384;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 27px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+    transition: .3s;
+    z-index: 10;
+}
+
+.back-arrow:hover {
+    background: #d63384;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* ENCABEZADO */
+
+.hero {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    padding: 85px 25px 55px;
+}
+
+.heart {
+    font-size: 48px;
+    color: #d63384;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #b34b79;
+    margin-top: 12px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 62px);
+    color: #a52d65;
+    margin: 12px 0;
+}
+
+.intro {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin: auto;
+    color: #795063;
+}
+
+.line {
+    width: 65px;
+    height: 2px;
+    background: #d76b99;
+    margin: 28px auto;
+}
+
+.scroll-text {
+    font-size: 12px;
+    color: #a45a79;
+}
+
+/* CUADRÍCULA SIMÉTRICA */
+
+.universe {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 25px 70px;
+}
+
+.worlds-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+/* TARJETAS */
+
+.world {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(117, 49, 78, .12);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.world:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 30px rgba(117, 49, 78, .18);
+}
+
+.world summary {
+    list-style: none;
+    min-height: 245px;
+    padding: 25px;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.world summary::-webkit-details-marker {
+    display: none;
+}
+
+.world summary::after {
+    content: "✦";
+    position: absolute;
+    right: 20px;
+    top: 5px;
+    font-size: 105px;
+    opacity: .13;
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+.world-number {
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    opacity: .8;
+}
+
+.world-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.world h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(23px, 3vw, 30px);
+    line-height: 1.2;
+}
+
+.world summary p {
+    font-size: 12px;
+    margin-top: 7px;
+    opacity: .85;
+}
+
+.open-label {
+    font-size: 11px;
+    margin-top: 20px;
+    opacity: .9;
+    letter-spacing: .4px;
+}
+
+/* FRASES */
+
+.world-content {
+    padding: 24px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #795063;
+    background: #fffafd;
+    animation: appear .3s ease;
+}
+
+.world-content strong {
+    display: block;
+    color: #c04f82;
+    margin-top: 14px;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+}
+
+/* COLORES INDIVIDUALES */
+
+.naruto summary {
+    background: linear-gradient(135deg, #ef8a36, #b94325);
+}
+
+.mha summary {
+    background: linear-gradient(135deg, #315d82, #172c49);
+}
+
+.marvel summary {
+    background: linear-gradient(135deg, #c92535, #651b2b);
+}
+
+.harry summary {
+    background: linear-gradient(135deg, #4a376e, #191d3b);
+}
+
+.cobra summary {
+    background: linear-gradient(135deg, #b72b30, #3b1019);
+}
+
+.karate summary {
+    background: linear-gradient(135deg, #c58a37, #583a24);
+}
+
+.walking summary {
+    background: linear-gradient(135deg, #53664b, #202d24);
+}
+
+.sins summary {
+    background: linear-gradient(135deg, #477b88, #253b57);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 65px 25px;
+    background: rgba(255,255,255,.38);
+}
+
+.footer-heart {
+    color: #d63384;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #a52d65;
+    margin-bottom: 8px;
+}
+
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #bd5683;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #795063;
+    margin-bottom: 25px;
+}
+
+footer span {
+    font-size: 11px;
+    color: #ad6483;
+    letter-spacing: 1px;
+}
+
+/* ANIMACIÓN */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    .hero {
+        padding-top: 95px;
+    }
+
+    .worlds-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .world summary {
+        min-height: 220px;
+    }
+
+    .back-arrow {
+        top: 15px;
+        left: 15px;
+    }
+
+    footer h2 {
+        font-size: 23px;
+    }
+
+    footer h3 {
+        font-size: 18px;
+    }
+}
+.next-arrow {
+    position: fixed;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #d63384;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+    transition: .3s;
+    z-index: 100;
+}
+
+.next-arrow:hover {
+    background: #d63384;
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+@media (max-width: 650px) {
+    .next-arrow {
+        top: auto;
+        bottom: 20px;
+        right: 20px;
+        transform: none;
+    }
+
+    .next-arrow:hover {
+        transform: scale(1.1);
+    }
+}
